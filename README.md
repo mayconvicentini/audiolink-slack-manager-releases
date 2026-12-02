@@ -2,20 +2,20 @@
      Do not edit here: changes are overwritten. Edit docs/RELEASE_README.md there. -->
 # AudioLink Slack Manager
 
-**Latest version: v4.1**
+**Latest version: v4.2**
 
 ## Download
 
 | Your computer | Download |
 |---|---|
-| Mac with Apple Silicon (M1, M2, M3, M4) | [AudioLink-Slack-Manager-4.1-macOS-Silicon.dmg](https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.1/AudioLink-Slack-Manager-4.1-macOS-Silicon.dmg) |
-| Mac with Intel (older Macs) | [AudioLink-Slack-Manager-4.1-macOS-Intel.dmg](https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.1/AudioLink-Slack-Manager-4.1-macOS-Intel.dmg) |
-| Windows | [AudioLink-Slack-Manager-4.1-Windows.zip](https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.1/AudioLink-Slack-Manager-4.1-Windows.zip) |
+| Mac with Apple Silicon (M1, M2, M3, M4) | [AudioLink-Slack-Manager-4.2-macOS-Silicon.dmg](https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.2/AudioLink-Slack-Manager-4.2-macOS-Silicon.dmg) |
+| Mac with Intel (older Macs) | [AudioLink-Slack-Manager-4.2-macOS-Intel.dmg](https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.2/AudioLink-Slack-Manager-4.2-macOS-Intel.dmg) |
+| Windows | [AudioLink-Slack-Manager-4.2-Windows.zip](https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.2/AudioLink-Slack-Manager-4.2-Windows.zip) |
 
 Not sure which Mac you have? Apple menu → **About This Mac**. "Apple M…" means Apple Silicon.
 
-Always use the latest version. Older ones are kept on the
-[releases page](https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases) for reference only and may no longer sign in.
+Always use the latest version: it is the only one available here. Older versions
+are taken down when a new one comes out, because they may no longer sign in.
 
 ---
 
@@ -68,8 +68,13 @@ Your role is detected automatically — no password needed.
 If your role has no access, you'll see a "no access" screen — that's expected.
 
 ## Updates
-The app checks for a newer version each time it launches and offers a download link
-when one is available.
+The app checks for a newer version each time it launches. When there is one, click
+**Update and restart**: the app downloads it, installs it and reopens by itself.
+
+If that button isn't there (the dialog says why — for example, on a Mac the app has
+to be in the Applications folder, not opened from the disk image), or the update
+doesn't complete, click **Download** and install the new version the same way you
+installed this one.
 
 ## Help
 Something not working? Contact your AudioLink administrator.
