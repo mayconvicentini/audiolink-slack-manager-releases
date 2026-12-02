@@ -2,17 +2,17 @@
      Do not edit here: changes are overwritten. Edit docs/RELEASE_README.md there. -->
 # AudioLink Slack Manager
 
-**Latest version: v4.2**
+**Latest version: v4.3**
 
 ## Download
 
 | Your computer | Download |
 |---|---|
-| Mac with Apple Silicon (M1, M2, M3, M4) | [AudioLink-Slack-Manager-4.2-macOS-Silicon.dmg](https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.2/AudioLink-Slack-Manager-4.2-macOS-Silicon.dmg) |
-| Mac with Intel (older Macs) | [AudioLink-Slack-Manager-4.2-macOS-Intel.dmg](https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.2/AudioLink-Slack-Manager-4.2-macOS-Intel.dmg) |
-| Windows | [AudioLink-Slack-Manager-4.2-Windows.zip](https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.2/AudioLink-Slack-Manager-4.2-Windows.zip) |
+| Mac | [AudioLink-Slack-Manager-4.3-macOS.dmg](https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.3/AudioLink-Slack-Manager-4.3-macOS.dmg) |
+| Windows | [AudioLink-Slack-Manager-4.3-Windows.zip](https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.3/AudioLink-Slack-Manager-4.3-Windows.zip) |
 
-Not sure which Mac you have? Apple menu → **About This Mac**. "Apple M…" means Apple Silicon.
+The Mac download is the same for every Mac, Apple Silicon (M1 and later) or Intel:
+you don't need to know which one you have.
 
 Always use the latest version: it is the only one available here. Older versions
 are taken down when a new one comes out, because they may no longer sign in.
@@ -26,11 +26,8 @@ for your role.
 ## Install
 
 ### macOS
-1. Download the DMG for your Mac:
-   - **Apple Silicon** (M1/M2/M3/M4) → `…-macOS-Silicon.dmg`
-   - **Intel** (older Macs) → `…-macOS-Intel.dmg`
-
-   Not sure? Apple menu →  → About This Mac. "Apple M…" = Silicon.
+1. Download `…-macOS.dmg`. It is the same file for every Mac, Apple Silicon
+   (M1 and later) or Intel: you don't need to know which one you have.
 2. Open the DMG and **drag AudioLink Slack Manager into the Applications folder**.
 3. Launch it from Applications.
 
@@ -58,6 +55,10 @@ Your role is detected automatically — no password needed.
 **Tech support — Join & Leave**
 - Join or leave channels individually, or use **Join all / Leave all**. Type in the
   search box first to scope those buttons to just the matching channels.
+
+**Onboarding engineer — Join & Leave**
+- Join or leave any channel individually: tick the channels you need and confirm.
+  There is no **Join all / Leave all** for this role.
 
 **Admin (@audiolink.co)**
 - Add or remove anyone (people or apps) to/from channels.
