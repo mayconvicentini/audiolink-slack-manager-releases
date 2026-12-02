@@ -2,15 +2,15 @@
      Do not edit here: changes are overwritten. Edit docs/RELEASE_README.md there. -->
 # AudioLink Slack Manager
 
-**Latest version: v4.0**
+**Latest version: v4.1**
 
 ## Download
 
 | Your computer | Download |
 |---|---|
-| Mac with Apple Silicon (M1, M2, M3, M4) | [AudioLink-Slack-Manager-4.0-macOS-Silicon.dmg](https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.0/AudioLink-Slack-Manager-4.0-macOS-Silicon.dmg) |
-| Mac with Intel (older Macs) | [AudioLink-Slack-Manager-4.0-macOS-Intel.dmg](https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.0/AudioLink-Slack-Manager-4.0-macOS-Intel.dmg) |
-| Windows | [AudioLink-Slack-Manager-4.0-Windows.zip](https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.0/AudioLink-Slack-Manager-4.0-Windows.zip) |
+| Mac with Apple Silicon (M1, M2, M3, M4) | [AudioLink-Slack-Manager-4.1-macOS-Silicon.dmg](https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.1/AudioLink-Slack-Manager-4.1-macOS-Silicon.dmg) |
+| Mac with Intel (older Macs) | [AudioLink-Slack-Manager-4.1-macOS-Intel.dmg](https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.1/AudioLink-Slack-Manager-4.1-macOS-Intel.dmg) |
+| Windows | [AudioLink-Slack-Manager-4.1-Windows.zip](https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.1/AudioLink-Slack-Manager-4.1-Windows.zip) |
 
 Not sure which Mac you have? Apple menu → **About This Mac**. "Apple M…" means Apple Silicon.
 
