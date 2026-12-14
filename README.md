@@ -2,14 +2,14 @@
      Do not edit here: changes are overwritten. Edit docs/RELEASE_README.md there. -->
 # AudioLink Slack Manager
 
-**Latest version: v4.3**
+**Latest version: v4.4**
 
 ## Download
 
 | Your computer | Download |
 |---|---|
-| Mac | [AudioLink-Slack-Manager-4.3-macOS.dmg](https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.3/AudioLink-Slack-Manager-4.3-macOS.dmg) |
-| Windows | [AudioLink-Slack-Manager-4.3-Windows.zip](https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.3/AudioLink-Slack-Manager-4.3-Windows.zip) |
+| Mac | [AudioLink-Slack-Manager-4.4-macOS.dmg](https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.4/AudioLink-Slack-Manager-4.4-macOS.dmg) |
+| Windows | [AudioLink-Slack-Manager-4.4-Windows.zip](https://github.com/mayconvicentini/audiolink-slack-manager-releases/releases/download/v4.4/AudioLink-Slack-Manager-4.4-Windows.zip) |
 
 The Mac download is the same for every Mac, Apple Silicon (M1 and later) or Intel:
 you don't need to know which one you have.
